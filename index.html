@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doskа — Rus tilini o'rganish</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="icon" type="icon" href="./img/logo.png">
+
+
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand"><span class="dot"></span>RusStep</div>
+            <nav class="tabs" id="tabs">
+                <button data-view="home" class="active">Bosh sahifa</button>
+                <button data-view="cards">Lug'at</button>
+                <button data-view="grammar">Grammatika</button>
+                <button data-view="quiz">Testlar</button>
+                <button data-view="alpha">Alifbo</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section class="view active" id="view-home">
+            <div class="section-bg" style="height:420px;">
+                <svg viewBox="0 0 1000 420" preserveAspectRatio="xMidYMid slice">
+                    <g font-family="JetBrains Mono, monospace" font-weight="600" fill="var(--chalk)">
+                        <text x="600" y="260" font-size="320" opacity=".05">Р</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="hero">
+                <div>
+                    <h1>Rus tilini <span>o'rgan</span>,<br>doskani to'ldir.</h1>
+                    <p class="lead">So'zlar, grammatika qoidalari va testlar — barcha darajalar uchun bitta joyda.
+                        Kartochkalarni ag'darib so'z yodlang, qoidalarni o'qing, testda bilimingizni sinang.</p>
+                    <div class="cta-row">
+                        <button class="btn primary" onclick="goTo('cards')">Lug'atni boshlash</button>
+                        <button class="btn ghost" onclick="goTo('grammar')">Grammatikani ko'rish</button>
+                    </div>
+                    <div class="stat-row">
+                        <div class="stat"><b id="stat-words">0</b><span>so'z lug'atda</span></div>
+                        <div class="stat"><b id="stat-topics">0</b><span>grammatika mavzusi</span></div>
+                        <div class="stat"><b id="stat-questions">0</b><span>test savoli</span></div>
+                    </div>
+                </div>
+                <div class="board">
+                    <svg viewBox="0 0 320 240">
+                        <!-- Onion-dome tower -->
+                        <g>
+                            <path class="chalk-stroke red"
+                                d="M250 60 C 240 40, 260 20, 270 32 C 280 20, 300 40, 290 60 L 290 70 L 250 70 Z" />
+                            <path class="chalk-stroke red" d="M270 20 L270 8" />
+                            <path class="chalk-stroke" d="M245 70 L245 150 L295 150 L295 70" />
+                            <path class="chalk-stroke" d="M258 150 L258 120 L282 120 L282 150" />
+                            <path class="chalk-stroke" d="M240 150 L300 150" />
+                        </g>
+                        <!-- Matryoshka doll -->
+                        <g>
+                            <path class="chalk-stroke gold"
+                                d="M110 150 C 90 150, 82 130, 90 112 C 78 108, 78 88, 96 84 C 90 70, 100 55, 118 58 C 134 55, 146 70, 138 84 C 156 88, 156 108, 144 112 C 152 130, 144 150, 124 150 Z" />
+                            <circle class="chalk-stroke gold" cx="119" cy="82" r="4" />
+                            <path class="chalk-stroke gold" d="M104 96 C 110 104, 128 104, 134 96" />
+                            <path class="chalk-stroke" d="M96 118 C 106 126, 132 126, 142 118" />
+                        </g>
+                        <!-- Open book -->
+                        <g>
+                            <path class="chalk-stroke" d="M30 165 L100 155 L100 200 L30 210 Z" />
+                            <path class="chalk-stroke" d="M100 155 L170 165 L170 210 L100 200 Z" />
+                            <path class="chalk-stroke" d="M40 172 L92 165 M40 184 L92 178 M40 196 L92 191" />
+                            <path class="chalk-stroke" d="M108 165 L160 172 M108 178 L160 184 M108 191 L160 196" />
+                        </g>
+                        <!-- ground line -->
+                        <path class="chalk-stroke" d="M15 212 C 100 220, 220 220, 305 212" />
+                    </svg>
+                    <p class="cap mono">привет · мир · учить</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FLASHCARDS -->
+        <section class="view" id="view-cards">
+            <div class="section-bg">
+                <svg viewBox="0 0 1000 320" preserveAspectRatio="xMidYMid slice">
+                    <g stroke="var(--teal)" fill="none" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" opacity=".55">
+                        <path
+                            d="M70 60 C60 45,75 30,90 38 C95 25,115 25,118 40 C132 38,138 55,125 63 C130 75,115 85,102 78 C92 90,72 85,72 70 Z"
+                            transform="rotate(-8 90 55)" />
+                        <path d="M840 40 L900 40 L900 90 L840 90 Z M850 55 L890 55 M850 68 L890 68 M850 81 L875 81"
+                            transform="rotate(6 870 65)" />
+                        <path d="M180 220 C180 200,205 200,205 220 C205 235,180 235,180 220"
+                            transform="rotate(10 190 215)" />
+                        <path d="M520 200 L560 160 L600 200 L580 200 L580 230 L540 230 L540 200 Z"
+                            transform="rotate(-4 560 195)" />
+                        <path d="M700 230 C690 210,710 195,725 205 C725 190,750 190,752 208 C768 205,775 225,760 233"
+                            transform="rotate(5 725 210)" />
+                        <path d="M300 90 L340 90 M320 70 L320 110 M310 80 L330 100 M330 80 L310 100"
+                            transform="rotate(12 320 90)" />
+                        <path d="M950 180 C950 160,975 160,975 180 C975 195,950 195,950 180"
+                            transform="rotate(-10 962 175)" />
+                        <path d="M30 260 L60 260 L60 300 L30 300 Z M35 270 L55 270 M35 280 L55 280 M35 290 L48 290"
+                            transform="rotate(-6 45 280)" />
+                    </g>
+                </svg>
+            </div>
+            <div class="section-head">
+                <p class="eyebrow">Lug'at</p>
+                <h2>Kartochkalar bilan so'z boyliging'izni oshiring</h2>
+                <p>Kartochkani bosing — tarjimasi chiqadi. O'q tugmalari bilan keyingi/oldingi so'zga o'ting.</p>
+            </div>
+            <div class="filters" id="cat-filters"></div>
+            <div class="filters" id="lvl-filters"></div>
+            <div class="card-stage">
+                <div class="flash" id="flash" onclick="flipCard()">
+                    <div class="flash-inner" id="flashInner">
+                        <div class="face front">
+                            <span class="tag mono" id="frontTag">SO'Z</span>
+                            <div class="cat-icon" id="frontIcon"></div>
+                            <div class="word" id="frontWord">—</div>
+                            <div class="hint">bosing va tarjimani ko'ring</div>
+                        </div>
+                        <div class="face back">
+                            <span class="tag mono" id="backTag">TARJIMA</span>
+                            <div class="cat-icon" id="backIcon"></div>
+                            <div class="uzword" id="backWord">—</div>
+                            <div class="translit" id="backTranslit"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stage-controls">
+                    <button class="icon-btn" onclick="prevCard(event)" aria-label="Oldingi">←</button>
+                    <span class="progress-txt mono" id="cardProgress">0 / 0</span>
+                    <button class="icon-btn" onclick="nextCard(event)" aria-label="Keyingi">→</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- GRAMMAR -->
+        <section class="view" id="view-grammar">
+            <div class="section-bg">
+                <svg viewBox="0 0 1000 320" preserveAspectRatio="none">
+                    <line x1="90" y1="0" x2="90" y2="320" stroke="var(--red)" stroke-width="1.4" opacity=".35" />
+                    <g stroke="var(--chalk)" stroke-width="1" opacity=".18">
+                        <line x1="0" y1="40" x2="1000" y2="40" />
+                        <line x1="0" y1="72" x2="1000" y2="72" />
+                        <line x1="0" y1="104" x2="1000" y2="104" />
+                        <line x1="0" y1="136" x2="1000" y2="136" />
+                        <line x1="0" y1="168" x2="1000" y2="168" />
+                        <line x1="0" y1="200" x2="1000" y2="200" />
+                        <line x1="0" y1="232" x2="1000" y2="232" />
+                        <line x1="0" y1="264" x2="1000" y2="264" />
+                        <line x1="0" y1="296" x2="1000" y2="296" />
+                    </g>
+                    <g fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" opacity=".45">
+                        <path
+                            d="M860 60 C850 45,865 30,880 38 C885 25,905 25,908 40 C922 38,928 55,915 63 C920 75,905 85,892 78"
+                            transform="rotate(6 890 55)" />
+                        <path d="M760 210 L790 180 L820 210 L805 210 L805 235 L775 235 L775 210 Z"
+                            transform="rotate(-5 790 205)" />
+                    </g>
+                </svg>
+            </div>
+            <div class="section-head">
+                <p class="eyebrow">Grammatika</p>
+                <h2>Qoidalarni bosqichma-bosqich o'rganing</h2>
+                <p>Har bir mavzuni bosib oching, misollarni o'qing.</p>
+            </div>
+            <div class="accordion" id="grammarList"></div>
+        </section>
+
+        <!-- QUIZ -->
+        <section class="view" id="view-quiz">
+            <div class="section-bg">
+                <svg viewBox="0 0 1000 320" preserveAspectRatio="xMidYMid slice">
+                    <g fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" opacity=".4">
+                        <path d="M120 60 C120 35,150 30,158 50 C164 65,145 65,145 82 M145 100 L145 102"
+                            transform="rotate(-6 140 65)" />
+                        <path d="M880 220 C880 195,910 190,918 210 C924 225,905 225,905 242 M905 260 L905 262"
+                            transform="rotate(8 900 225)" />
+                        <path d="M40 30 L60 50 M60 30 L40 50" transform="rotate(10 50 40)" />
+                        <path d="M950 100 L965 115 M965 100 L950 115" transform="rotate(-8 957 107)" />
+                        <path d="M30 60 L46 68 L30 76" transform="rotate(0 38 68)" />
+                    </g>
+                    <g stroke="var(--teal)" stroke-width="1.6" fill="none" stroke-linecap="round"
+                        stroke-linejoin="round" opacity=".4">
+                        <path d="M500 250 C500 225,530 220,538 240 C544 255,525 255,525 272 M525 290 L525 292"
+                            transform="rotate(4 520 255)" />
+                    </g>
+                </svg>
+            </div>
+            <div class="section-head">
+                <p class="eyebrow">Testlar</p>
+                <h2>Bilimingizni sinab ko'ring</h2>
+                <p>Har bir savolga to'g'ri javobni tanlang. Oxirida natijangizni ko'rasiz.</p>
+            </div>
+            <div class="quiz-box" id="quizBox"></div>
+        </section>
+
+        <!-- ALPHABET -->
+        <section class="view" id="view-alpha">
+            <div class="section-bg">
+                <svg viewBox="0 0 1000 320" preserveAspectRatio="xMidYMid slice">
+                    <g font-family="JetBrains Mono, monospace" font-weight="600" fill="var(--chalk)">
+                        <text x="30" y="180" font-size="220" opacity=".07">Б</text>
+                        <text x="330" y="230" font-size="260" opacity=".06">Ж</text>
+                        <text x="650" y="200" font-size="220" opacity=".08">Я</text>
+                        <text x="880" y="140" font-size="150" opacity=".07">Ф</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="section-head">
+                <p class="eyebrow">Alifbo</p>
+                <h2>Rus alifbosi — 33 harf</h2>
+                <p>Har bir harfning nomi va taxminiy talaffuzi (o'zbekcha tovushlarga solishtirilgan).</p>
+            </div>
+            <div class="alpha-grid" id="alphaGrid"></div>
+        </section>
+
+    </main>
+
+    <footer>Doskа — rus tilini o'rganish uchun mashq maydonchasi. Barcha ma'lumotlar shu fayl ichida saqlanadi.</footer>
+
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
